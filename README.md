@@ -7,13 +7,13 @@ Chief learning resource: https://machinelearningmastery.com/building-a-convoluti
 
 Current accuracy of model: ~67%  
 
-#Results at a glance  
+## Results at a glance  
 Metric | Performance  
 Top-1 accuracy | 67%  
 Top-3 accuracy |	97%    
 Number of classes |	36  
 
-#Confusion Matrix Analysis
+## Confusion Matrix Analysis
 <img width="3240" height="2880" alt="confusion_matrix" src="https://github.com/user-attachments/assets/c4a090f9-73fc-4889-8e51-cf0ba024f15c" />  
 This is a row-normalized confusion matrix.
 Key observations:
@@ -23,7 +23,7 @@ Key observations:
 
 -The difference between top-1 and top-3 accuracy indicates that the correct class frequently appears among the model's highest-confidence predictions, despite not always being ranked first.  
 
-#Limitations
+## Limitations
 
 -The model achieves 67% top-1 validation accuracy, indicating scope for improvement in fine-grained gesture discrimination.
 
